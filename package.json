@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "boodoo": "^1.4.6",
+    "boodoo": "^1.4.7",
     "haticons": "^1.0.4"
   },
   "devDependencies": {
